@@ -2,7 +2,7 @@
 
 ## AgentFlow–HAAG Global Multi-Index Bibliometric Intelligence Framework 11.0
 
-![Journal Citation Intelligence Framework](PIC/logo.png)
+![Journal Citation Intelligence Framework](/PIC/logo.png)
 
 **Adaptive Multi-Agent Framework for Global Journal Citation Discovery, Verification, and Geographical Analysis**
 
